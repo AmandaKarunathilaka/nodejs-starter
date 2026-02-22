@@ -1,0 +1,39 @@
+# Node.js & Express Starter .gitignore
+
+# Dependency directories
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime files
+pids/
+*.pid
+*.seed
+
+# OS files
+.DS_Store
+
+# Environment variables
+.env
+
+# Misc
+*.swp
+
+# Coverage
+coverage/
+
+# Build
+build/
+dist/
+
+# Optional: SQLite DB
+*.sqlite
+*.db
+
+# Ignore local files
+local.env
