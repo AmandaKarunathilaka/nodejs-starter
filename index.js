@@ -3,15 +3,17 @@
 
 const express = require('express');
 const exampleRoutes = require('./routes/example');
+const aknameRoutes = require('./routes/amanda');
 
 const app = express();
-const PORT = 3000;
+const PORT = 3000; // server run on this port
 
 // Middleware to parse JSON bodies
-app.use(express.json());
+app.use(express.json()); // allow server to read JSON data from request
 
 // Mount example routes under /api
 app.use('/api', exampleRoutes);
+app.use('api', aknameRoutes);
 
 // Root route
 app.get('/', (req, res) => {
